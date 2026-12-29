@@ -1,0 +1,40 @@
+name: Light the windows
+
+on:
+  schedule:
+    - cron: "17 4,16 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/windows/**, .github/workflows/windows.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windows
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet numpy pillow
+      - name: Render the building
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/windows/windows.py "$GITHUB_REPOSITORY_OWNER" out
+      # The pictures live alone on their own branch, so main does not grow every day.
+      - name: Publish on the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan output
+          cp out/*.webp . && git add ./*.webp
+          git commit -m "Light the windows"
+          git push --force origin output
