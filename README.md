@@ -2,7 +2,7 @@
 
 <h3 align="center">I build web platforms, desktop and mobile apps, and game server systems.</h3>
 
-<a href="https://github.com/NotTheCray/phone_mirror"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/poster-phone-mirror-still.webp"><img src="assets/poster-phone-mirror.webp" width="50%" alt="Phone Mirror: your Android on your PC"></picture></a><a href="https://github.com/NotTheCray/fx-pkg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/poster-fx-pkg-still.webp"><img src="assets/poster-fx-pkg.webp" width="50%" alt="FX-PKG: FiveM and RedM servers with one command"></picture></a>
+<a href="https://github.com/NotTheCray/phone_mirror"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-phone-mirror-still.webp"><img src="assets/card-phone-mirror.webp" width="50%" alt="Phone Mirror: your Android on your PC"></picture></a><a href="https://github.com/NotTheCray/fx-pkg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card-fx-pkg-still.webp"><img src="assets/card-fx-pkg.webp" width="50%" alt="FX-PKG: FiveM and RedM servers with one command"></picture></a>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-still.webp"><img src="assets/stack.webp" width="100%" alt="My stack. Languages: TypeScript, JavaScript, Lua, Python, C++, C#, Rust, Kotlin. Web and apps: React, Next.js, Vue, Astro, Tailwind, Vite, Tauri, Gradle. Servers and tools: FiveM, Discord, Node.js, Bun, Docker, MySQL, Prisma, GitHub Actions."></picture>
 
