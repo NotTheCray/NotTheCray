@@ -1,8 +1,8 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cray-still.webp"><img src="assets/cray.webp" width="100%" alt="CRAY in glowing light bulbs on a brick wall at night, mirrored on the wet street"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sign-still.webp"><img src="assets/sign.webp" width="100%" alt="CRAY in glowing light bulbs on a brick wall at night, mirrored on the wet street"></picture>
 
 <h3 align="center">I build web platforms, desktop and mobile apps, and game server systems.</h3>
 
-<a href="https://github.com/NotTheCray/phone_mirror"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/phone-mirror-still.webp"><img src="assets/phone-mirror.webp" width="50%" alt="Phone Mirror: your Android on your PC"></picture></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/soon-still.webp"><img src="assets/soon.webp" width="50%" alt="Next project: opening soon"></picture>
+<a href="https://github.com/NotTheCray/phone_mirror"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/project-phone-mirror-still.webp"><img src="assets/project-phone-mirror.webp" width="50%" alt="Phone Mirror: your Android on your PC"></picture></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/project-soon-still.webp"><img src="assets/project-soon.webp" width="50%" alt="Next project: opening soon"></picture>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-still.webp"><img src="assets/stack.webp" width="100%" alt="My stack. Languages: TypeScript, JavaScript, Lua, Python, C++, C#, Rust, Kotlin. Web and apps: React, Next.js, Vue, Astro, Tailwind, Vite, Tauri, Gradle. Servers and tools: FiveM, Discord, Node.js, Bun, Docker, MySQL, Prisma, GitHub Actions."></picture>
 
@@ -10,4 +10,4 @@
 
 <p align="center"><sub>Every window is a day of the last year. The light is on when I committed something.</sub></p>
 
-<a href="https://www.npmjs.com/~notthecray"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/npm-still.webp"><img src="assets/npm.webp" width="50%" alt="My npm profile"></picture></a><a href="https://gravatar.com/notthecray"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/gravatar-still.webp"><img src="assets/gravatar.webp" width="50%" alt="My Gravatar profile"></picture></a>
+<a href="https://www.npmjs.com/~notthecray"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/link-npm-still.webp"><img src="assets/link-npm.webp" width="50%" alt="My npm profile"></picture></a><a href="https://gravatar.com/notthecray"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/link-gravatar-still.webp"><img src="assets/link-gravatar.webp" width="50%" alt="My Gravatar profile"></picture></a>
